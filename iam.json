@@ -1,0 +1,18 @@
+{
+  "bindings": [
+    {
+      "members": [
+        "serviceAccount:app-kms-sa@python-project-454309.iam.gserviceaccount.com"
+      ],
+      "role": "roles/cloudkms.cryptoKeyEncrypterDecrypter"
+    },
+    {
+      "members": [
+        "serviceAccount:app-kms-sa@python-project-454309.iam.gserviceaccount.com"
+      ],
+      "role": "roles/cloudkms.viewer"
+    }
+  ],
+  "etag": "BwZDse9-ZTc=",
+  "version": 1
+}

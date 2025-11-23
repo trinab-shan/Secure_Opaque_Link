@@ -1,0 +1,18 @@
+ENV=prod
+
+# Admin login
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=abcd
+
+# JWT Secret (already valid)
+JWT_SECRET=ad782cb3f7f63fe9d8271fe7d57dc1985e554e2a01c01929e439375837fccb8b
+
+# Encryption key file path (inside container)
+KEK_PATH=/srv/app/secrets/kek.bin
+
+# Rate limiting / Redis (temporary placeholder until we create Render Redis)
+REDIS_URL=redis://red-d4havt4hg0os738ak8lg:6379
+
+# SQLite database path (inside Docker container)
+DATABASE_URL=sqlite:////srv/app/data/nebulon.db
+
